@@ -8,7 +8,7 @@ A Sempena 1.32 1.66 produk 1.72 1.94 kita 1.98 2.18| sampai 2.26 2.68 dah 2.8 2.
 A Kita 3.68 3.9 nak 3.94 4.06 buat 4.08 4.22| *promo 4.28 4.64 *special 4.76 5.3| untuk 5.4 5.62 warga 5.66 5.92 *Kelantan 5.96 6.44|
 B Antara 8.58 8.88 item 8.92 9.22| yang 9.24 9.32 terpilih 9.36 9.7 untuk 9.76 9.94| *buy 9.98 10.06 *one 10.07 10.16 *free 10.22 10.38 *one 10.39 10.54 ni 10.64 10.72|
 B Yang 10.78 10.9 pertama 10.96 11.32| kita 11.44 11.76 ada 11.92 12.18|
-C *Baju 12.73 13.09 *Melayu 13.19 13.59 *Kid 13.9 14.25| Kita 14.41 14.58 ada 14.6 14.79| *slim 14.95 15.28 *fit 15.55 15.85|
+C *Baju 12.73 13.09 *Melayu 13.19 13.59 *Kids 13.9 14.25| Kita 14.41 14.58 ada 14.6 14.79| *slim 14.95 15.28 *fit 15.55 15.85|
 D Kita 16.4 16.73 ada 16.85 17.05| *tailor 17.19 17.5 *fit 17.55 17.83|
 E Yang 18.1 18.22 ni 18.24 18.36 adalah 18.4 18.6| item-item 18.7 19.1 yang 19.14 19.24 terpilih 19.26 19.58| untuk 19.64 19.86 *buy 19.92 20.05 *one 20.07 20.22| *free 20.28 20.46 *one 20.48 20.7|
 F Antara 21.42 21.7 *hadiah 21.74 21.94| yang 21.98 22.08 kita 22.1 22.22 nak 22.28 22.38 bui 22.4 22.64| hari 22.82 22.96 *Sabtu 23.0 23.28 ni 23.32 23.48|
@@ -43,7 +43,7 @@ ba=O("A",6.88);bb=O("B",8.56)
 G+=clip("bogo",ba,bb,'<div class="flash" id="bf"></div><div class="big w" id="b1">BUY ONE</div><div class="big y" id="b2">FREE ONE</div>',30)
 G+=clip("badge",O("B",8.8),O("E",18.1),star,22)
 ia=O("C",12.67);ie=O("E",20.76)
-G+=clip("items",ia,ie,'<div class="lab" id="il">ITEM TERPILIH</div><div class="card pk" id="i1"><em>1</em>BAJU MELAYU KID</div><div class="card bl" id="i2"><em>2</em>SLIM FIT</div><div class="card pu" id="i3"><em>3</em>TAILOR FIT</div>',21)
+G+=clip("items",ia,ie,'<div class="lab" id="il">ITEM TERPILIH</div><div class="card pk" id="i1"><em>1</em>BAJU MELAYU KIDS</div><div class="card bl" id="i2"><em>2</em>SLIM FIT</div><div class="card pu" id="i3"><em>3</em>TAILOR FIT</div>',21)
 G+=clip("stamp",O("E",19.88),ie,star,23)
 ha=O("F",21.4)
 G+=clip("gift",ha,O("F",23.62),f'<div class="ic" id="gi">{gift}</div><div class="big y sm" id="g1">HADIAH</div><div class="tape" id="g2">SABTU NI!</div>')
